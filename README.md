@@ -10,8 +10,10 @@ In a sample database of 20 chats with 30 messages each, `--keep 3` took data and
 
 ## Install
 
+Not on PyPI yet. Install it from GitHub:
+
 ```
-pip install langgraph-trim
+pip install git+https://github.com/Bhavithbhavi/langgraph-trim
 ```
 
 It needs Python 3.11 or newer and MongoDB 4.4 or newer. The only dependency is `pymongo`.
