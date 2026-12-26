@@ -1,0 +1,40 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "langgraph-trim"
+version = "0.1.0"
+description = "Trim old LangGraph checkpoints in MongoDB without breaking paused agents."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.11"
+authors = [{ name = "Bhavith Pulluru" }]
+keywords = ["langgraph", "langchain", "mongodb", "checkpoint", "cleanup", "retention"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Topic :: Database",
+]
+dependencies = ["pymongo>=4.6"]
+
+[project.urls]
+Homepage = "https://github.com/Bhavithbhavi/langgraph-trim"
+Issues = "https://github.com/Bhavithbhavi/langgraph-trim/issues"
+
+[project.scripts]
+langgraph-trim = "langgraph_trim.cli:main"
+
+[dependency-groups]
+dev = ["pytest>=8", "ruff", "langgraph>=1.0", "langgraph-checkpoint-mongodb>=0.4"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
