@@ -90,7 +90,7 @@ trim(saver, keep=3, older_than=timedelta(days=7), dry_run=False)
 
 - You can only go back to, or branch from, checkpoints that were kept. Raise `--keep` if you use time travel.
 - MongoDB reuses the freed space but may not shrink the files on disk.
-- This is an independent project, not part of LangGraph or MongoDB. It reads the collections that `langgraph-checkpoint-mongodb` writes, and is tested with version 0.5.1 on MongoDB 8. Try the preview first after upgrading either one.
+- This is an independent project, not part of LangGraph or MongoDB. It reads the collections that `langgraph-checkpoint-mongodb` writes, and is tested with version 0.5.1 on MongoDB 7 and 8. Try the preview first after upgrading either one.
 
 If you only need to drop everything after a certain age, the saver's own `ttl` option does that without this tool.
 
